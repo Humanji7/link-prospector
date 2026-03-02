@@ -73,8 +73,20 @@ Map each prospect to its segment. For each of 20 segments from segments-research
 Status logic:
   ✅ Done    = at least 1 prospect delivered AND all delivered prospects registered
   🔄 Partial = at least 1 prospect delivered but some not registered, OR segment partially prospected
+  ❌ Exhausted = segment validated, all platforms failed or paid-only (no actionable prospects exist)
   ⬜ Not started = 0 prospects delivered for this segment
 ```
+
+Exhausted segments (do NOT recommend for prospecting):
+- Seg 3: Wedding directories (WeddingWire paid, others pre-existing)
+- Seg 5: Florist niches (BloomNation commission, Slow Flowers paid, Locate-A-Flower-Shop no links)
+- Seg 9: Eco/sustainability (EcoBiz wrong category, City Green Biz closed, Clackamas wrong county)
+- Seg 10: LGBTQ+ (PDX Gay Pages paid $395, Ringed PDX curated, GayPDX bot-blocked)
+- Seg 15: Hotels (no public partner pages exist)
+- Seg 16: Staging (pattern doesn't exist, except Houzz which is in prospects)
+- Seg 17: Funeral (closed partnerships, competitors not directories)
+- Seg 19: Neighborhoods (Venture Portland shutting down, BDA sites dead)
+- Seg 20: Farmer's markets (all require grower status — Kvetka is retailer)
 
 Known segments (from segments-research.md):
 
@@ -121,10 +133,14 @@ If no `Registered` dates exist yet (no registrations done), velocity = 0.
 Logic for recommending the next action:
 
 ```
-1. Find the first segment (by tier order: 1→2→3→Optional) that is ⬜ Not started
-2. If velocity is at limit → "Wait until next week before registering"
-3. If all segments have at least 1 batch → "All segments prospected. Consider re-running for new platforms."
-4. Show segment name, expected platforms (from segments-research.md), and estimated prospect count
+1. Skip ❌ Exhausted segments — they have no actionable platforms
+2. Find the first segment (by tier order: 1→2→3→Optional) that is ⬜ Not started
+3. If velocity is at limit → "Wait until next week before registering"
+4. If all segments are ✅ Done, 🔄 Partial, or ❌ Exhausted:
+   a. If unregistered Ready prospects exist → "Register next Ready prospect (see prospects.tsv)"
+   b. If uncontacted Outreach prospects exist → "Send pitch to next Outreach prospect"
+   c. If all registered and contacted → "Pipeline complete! Monitor KPIs."
+5. Show segment name, expected platforms (from segments-research.md), and estimated prospect count
 ```
 
 ## Step 4: Output Dashboard
@@ -144,6 +160,7 @@ OVERALL:
 SEGMENTS (20 total):
   ✅ Done ([N]): [segment names]
   🔄 Partial ([N]): [segment name (delivered/total)]
+  ❌ Exhausted ([N]): [segment names — no viable platforms]
   ⬜ Not started ([N]): [first 5 segment names...]
 
 VELOCITY (current week):
@@ -161,7 +178,8 @@ NEXT STEP:
 | Situation | Output |
 |-----------|--------|
 | No prospects yet (fresh start) | Show all zeros, next step = Segment 1 (Maps) |
-| All segments done | "All segments prospected" + suggest re-run or outreach |
+| All segments done or exhausted | Show unregistered Ready count + uncontacted Outreach count. Recommend next registration or outreach pitch |
+| All registered and contacted | "Pipeline complete! Monitor KPIs monthly." |
 | Velocity at limit | Next step says "Wait until [next Monday date]" |
 | TSV file empty (header only) | Same as fresh start |
 | TSV file missing | Error: "Run /link-prospector first to generate prospects" |

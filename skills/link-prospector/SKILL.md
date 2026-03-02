@@ -118,11 +118,11 @@ Google's October 2025 spam update targets unnatural link velocity. Do NOT regist
 
 | Week | What to register | Max new listings |
 |------|-----------------|-----------------|
-| Week 1 | GBP + Bing + Apple + Foursquare (maps only) | 4 |
-| Week 2 | Yelp + Facebook + Instagram + Nextdoor | 4-5 |
-| Week 3 | Wedding directories (Zola, The Knot, WeddingWire) | 3-4 |
-| Week 4 | Portland-specific + niche florist | 4-5 |
-| Week 5+ | Tier 3 segments (2-3 per week, ongoing) | 2-3 |
+| Week 1 | Bing Places + Apple Business Connect + Foursquare | 3 |
+| Week 2 | Shop Small PDX + Small Shops Big Hearts + Houzz | 3 |
+| Week 3 | Eventbrite + PartySlate + Hotfrog + YP + Manta | 5 |
+| Week 4 | Alignable + start outreach pitches (media, photographers) | 1-3 |
+| Week 5+ | Continue outreach (planners, venues) — 2-3 per week | 2-3 |
 
 **Hard limit: no more than 5-8 new listings per week.**
 
@@ -162,11 +162,6 @@ Segment: Local directories
   "Portland small business directory submit"
   "shop local Portland directory"
 
-Segment: Eco/Sustainability
-  "Portland green business certification directory"
-  "sustainable business directory Oregon"
-  "eco-friendly florist directory Portland"
-
 Segment: Lifestyle blogs
   "best florists Portland Oregon" (find who writes these lists)
   "Portland florist blog feature"
@@ -176,9 +171,6 @@ Segment: Wedding venue vendor lists
   "Portland wedding venue preferred vendor list"
   "[venue name] preferred vendors" (per venue)
 
-Segment: LGBTQ+
-  "LGBTQ wedding vendor Portland Oregon"
-  "inclusive wedding directory Portland"
 ```
 
 ### Discovery Rules
@@ -230,8 +222,8 @@ Google does NOT use Domain Authority. Use these criteria instead:
 
 | SEO Value | Criteria | Examples |
 |-----------|----------|----------|
-| **High** | Real traffic + editorial control + thematic relevance to florist/local | PDX Monthly, The Knot, OregonLive, Yelp, WeddingWire |
-| **Medium** | Niche traffic + thematic relevance, OR high DA but less relevant | Slow Flowers, venue preferred vendor pages, PartySlate, Eventbrite |
+| **High** | Real traffic + editorial control + thematic relevance to florist/local | PDX Monthly, The Knot, OregonLive, Yelp, Houzz |
+| **Medium** | Niche traffic + thematic relevance, OR high DA but less relevant | PartySlate, Eventbrite, venue preferred vendor pages, photographer blogs |
 | **Low** | Minimal traffic, no editorial control, low relevance | Hotfrog, Citysearch, generic aggregator directories |
 
 **Prioritize High and Medium.** Low SEO Value platforms are optional — useful for NAP coverage only.
@@ -481,3 +473,18 @@ Before starting a batch:
 - [ ] Deduplicate against existing data
 - [ ] Deliver in batches of 5-12
 - [ ] Update `data/prospects-summary.md` and `data/prospects.tsv`
+
+## Lessons Learned (from Kvetka Flower validation, March 2026)
+
+Key findings from validating 58 platforms across 20 segments (62% kill rate):
+
+| Finding | Details |
+|---------|---------|
+| **"Free" directories often paywall the link** | WeddingWire Lite profile has no website link — only paid tiers get it. Always verify the free tier includes a clickable URL. |
+| **Eco/green business programs have narrow criteria** | EcoBiz Oregon = auto/landscape only. City of Portland Green Business = closed since 2020. Don't assume "green" = all businesses. |
+| **Farmer's markets require grower status** | All Portland markets (PFM, Saturday Market, Hollywood) require you grow what you sell. Retailers don't qualify. |
+| **Venue/hotel "preferred vendor" pages rarely exist publicly** | Most venues share vendor recommendations verbally to clients. Only ~1 in 5 has a public web page with links. |
+| **Photographer blog roundups = best outreach targets** | Low barrier (just ask), real contextual backlinks, and photographers actively invite new vendors. Best ROI in Tier 3. |
+| **Neighborhood BDAs are dying** | Venture Portland (umbrella org) is shutting down. Individual BDA sites are dead or unmaintained. |
+| **Niche florist directories are all paid or useless** | BloomNation (25% commission marketplace), Slow Flowers ($99/yr), Locate-A-Flower-Shop (no links). No free option exists. |
+| **LGBTQ+ directories in Portland are paid or curated** | PDX Gay Pages ($395), Ringed PDX (invite-only list). Not self-serve. |

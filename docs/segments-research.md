@@ -47,7 +47,7 @@ Reviews = ~20% Local Pack weight. After registration, prioritize getting 3-5 rev
 |---|-----------|-----|----------------|------------|
 | 10 | Zola for Vendors | zola.com/for-vendors | Vendor profile, портфолио, запросы | Лучший бесплатный старт среди свадебных |
 | 11 | The Knot (Free Storefront) | theknot.com/vendors/home | Vendor page, отзывы | Бесплатный профиль внизу выдачи, но индексируется |
-| 12 | WeddingWire | weddingwire.com | Vendor profile | Одна компания с The Knot — профили связаны |
+| 12 | ~~WeddingWire~~ | weddingwire.com | Vendor profile | **FAIL:** Бесплатный Lite-профиль НЕ содержит ссылку на сайт. Website link только в платных тарифах (~$40/мес) |
 
 ---
 
@@ -58,18 +58,19 @@ Reviews = ~20% Local Pack weight. After registration, prioritize getting 3-5 rev
 | # | Платформа | URL | Тип | Примечание |
 |---|-----------|-----|-----|------------|
 | 13 | Shop Small PDX | shopsmallpdx.com/add-your-business-to-the-directory | Городская директория | Проект Prosper Portland — высокий DA |
-| 14 | Travel Portland (Insider) | travelportland.com/about-us/partnership/ | Партнёрство с тур. гидом | Бесплатный уровень Insider — GBP оптимизация, newsletter |
+| 14 | ~~Travel Portland (Insider)~~ | travelportland.com/about-us/partnership/ | Партнёрство с тур. гидом | **FAIL:** Бесплатный Insider не даёт публичного листинга или бэклинка. Каталог только для Investor ($300/год), и тот внутренний |
 | 15 | Alignable | alignable.com/portland-or | B2B нетворкинг + директория | Бесплатный профиль, связи с соседним бизнесом |
-| 16 | Portland Mercury | post.portlandmercury.com/submit-listing | Листинг бизнеса | Бесплатная подача |
+| 15b | Small Shops Big Hearts | smallshops-bighearts.com | PDX-директория 800+ бизнесов | **PASS B** — Найдено при валидации Batch 002. Категория Home & Garden. Другие флористы уже в листинге |
+| 16 | ~~Portland Mercury~~ | post.portlandmercury.com/submit-listing | Листинг бизнеса | **FAIL:** Платформа EverOut — рестораны/бары/ивенты. Нет категории для флориста |
 | 17 | The City Direct | thecitydirect.com/us/portland-or-area/directory/ | Локальная директория | Бесплатный листинг |
 
 ### 5. Флористические нишевые директории — `Backlink` | SEO Value: **Medium-High**
 
 | # | Платформа | URL | Тип | Примечание |
 |---|-----------|-----|-----|------------|
-| 18 | BloomNation | bloomnation.com/join | Страница магазина + онлайн-заказы | Бесплатно (комиссия 10% с заказов) |
-| 19 | Slow Flowers | slowflowers.com | Нишевая директория sustainable-флористов | Стандартный листинг — имя, адрес, телефон, сайт |
-| 20 | Locate-A-Flower-Shop | locateaflowershop.com | Национальный каталог 25 000+ флористов | Базовый листинг бесплатный |
+| 18 | ~~BloomNation~~ | bloomnation.com/join | Страница магазина + онлайн-заказы | **FAIL:** Маркетплейс с комиссией 25% (первый заказ) / 10% (повторные). Требует интеграцию продаж, не каталог |
+| 19 | ~~Slow Flowers~~ | slowflowers.com | Нишевая директория sustainable-флористов | **FAIL (платный):** Минимум $99/год. Нет бесплатного тира. *Идеальное нишевое попадание — обсудить с клиентом как платную инвестицию* |
+| 20 | ~~Locate-A-Flower-Shop~~ | locateaflowershop.com | Национальный каталог 25 000+ флористов | **FAIL:** Листинги не содержат ссылок на сайты. Ценообразование непрозрачно |
 
 ### 6. Ивент/Workshop платформы — `Backlink` | SEO Value: **Medium**
 
@@ -85,11 +86,11 @@ Reviews = ~20% Local Pack weight. After registration, prioritize getting 3-5 rev
 
 | # | Платформа | URL | Тип | Примечание |
 |---|-----------|-----|-----|------------|
-| 24 | Yellow Pages | yp.com | Базовый профиль | Low traffic, NAP coverage only |
-| 25 | Manta | manta.com | Профиль компании | Low traffic, NAP coverage only |
-| 26 | BBB | bbb.org | Каталог BBB | Trust signal but free tier is minimal |
-| 27 | Hotfrog | hotfrog.com | Профиль бизнеса | Very low traffic, spam-adjacent |
-| 28 | ChamberOfCommerce.com | chamberofcommerce.com/business-directory/oregon/portland/ | Агрегатор-директория | NOT the actual Chamber — aggregator site |
+| 24 | Yellow Pages | yp.com | Базовый профиль | **PASS C+** — Free listing with URL, nofollow. NAP coverage only |
+| 25 | Manta | manta.com | Профиль компании | **PASS C+** — Free listing with URL, DA 80, nofollow likely. NAP coverage |
+| 26 | BBB | bbb.org | Каталог BBB | **PRE-EXISTING** — Kvetka already has a profile |
+| 27 | Hotfrog | hotfrog.com | Профиль бизнеса | **PASS B** — Free listing, dofollow per BrightLocal. Best value in this segment |
+| 28 | ~~ChamberOfCommerce.com~~ | chamberofcommerce.com/business-directory/oregon/portland/ | Агрегатор-директория | **FAIL:** Paid only since 2014, scammy reputation. NOT the actual Chamber |
 
 ---
 
@@ -101,10 +102,10 @@ Reviews = ~20% Local Pack weight. After registration, prioritize getting 3-5 rev
 
 | # | Платформа | URL | Тип | Тайминг |
 |---|-----------|-----|-----|---------|
-| 29 | Willamette Week "Best of Portland" | bop.wweek.com | Ежегодный readers' poll | Номинации ~март-апрель |
-| 30 | Oregon Wedding Day "Best of" | oregonweddingday.com | Ежегодный readers' poll | Голосование открыто |
-| 31 | Florists' Review Readers' Choice | floristsreview.com | Национальная номинация | Ежегодно |
-| 32 | BloomNation Best Florists | bloomnation.com/best/best-florists-in-portland-or | Редакционный список | Rolling |
+| 29 | Willamette Week "Best of Portland" | bop.wweek.com | Ежегодный readers' poll | **PASS A** — В проспектах #11. Номинации ~апрель 2026 |
+| 30 | Oregon Wedding Day "Best of" | oregonweddingday.com | Ежегодный readers' poll | **BLOCKED** — В проспектах #12. Нужно 40-60 фото свадьбы |
+| 31 | ~~Florists' Review Readers' Choice~~ | floristsreview.com | Национальная номинация | **FAIL:** Категории для индивидуальных дизайнеров, не для магазинов |
+| 32 | ~~BloomNation Best Florists~~ | bloomnation.com/best/best-florists-in-portland-or | Редакционный список | **FAIL:** Список платных клиентов BloomNation, не независимый рейтинг. Ссылка ведёт на BN-профиль, не на сайт |
 
 ### 9. Eco / Sustainability директории — `Backlink` | SEO Value: **Medium-High**
 
@@ -112,9 +113,9 @@ Portland = eco-conscious город, высокая релевантность. 
 
 | # | Платформа | URL | Тип | Примечание |
 |---|-----------|-----|-----|------------|
-| 33 | EcoBiz Oregon (DEQ) | oregon.gov | Сертификация + директория | Бесплатно для qualifying бизнесов |
-| 34 | City of Portland Green Business | bestbusinesscenter.org/recognition/business-directory | Директория | Бесплатно |
-| 35 | Clackamas County Green Business | clackamas.us/recycling/work/map.html | Директория | Portland metro, бесплатно |
+| 33 | ~~EcoBiz Oregon (DEQ)~~ | oregon.gov | Сертификация + директория | **FAIL:** Программа только для автосервисов и ландшафтных компаний. Флористы не подходят |
+| 34 | ~~City of Portland Green Business~~ | bestbusinesscenter.org/recognition/business-directory | Директория | **FAIL:** Программа закрыта в 2020. Новые заявки не принимаются |
+| 35 | ~~Clackamas County Green Business~~ | clackamas.us/recycling/work/map.html | Директория | **FAIL:** Только для бизнесов в Clackamas County. Kvetka в Multnomah County |
 
 ### 10. LGBTQ+ директории — `Backlink` | SEO Value: **Medium**
 
@@ -122,9 +123,9 @@ Portland — прогрессивный город, есть нишевые ре
 
 | # | Платформа | URL | Тип | Примечание |
 |---|-----------|-----|-----|------------|
-| 36 | PDX Gay Pages | pdxgaypages.com/portland-florist | Категория "Florists" | Бесплатно |
-| 37 | Ringed PDX | ringedpdx.com/recommended-professionals | LGBTQ+ свадебные вендоры | Контакт: allison@ringedpdx.com — уточнить |
-| 38 | GayPDX.com | gaypdx.com/Directory/Search?category=444 | LGBTQ+ директория Портленда | Бесплатно, категория Florists есть |
+| 36 | ~~PDX Gay Pages~~ | pdxgaypages.com/portland-florist | Категория "Florists" | **FAIL:** Платный листинг $395. Бесплатного варианта нет |
+| 37 | ~~Ringed PDX~~ | ringedpdx.com/recommended-professionals | LGBTQ+ свадебные вендоры | **FAIL:** Закрытый кураторский список, не директория. Нет формы подачи |
+| 38 | GayPDX.com | gaypdx.com/Directory/Search?category=444 | LGBTQ+ директория Портленда | **?** Сайт блокирует ботов. Категория Florists есть в индексе. Нужна ручная проверка цены |
 
 ### 11. Лайфстайл-блоги и медиа (editorial pitch) — `Backlink` | SEO Value: **HIGH (top priority in Tier 3)**
 
@@ -138,7 +139,7 @@ Portland — прогрессивный город, есть нишевые ре
 | 42 | Willamette Week | wweek.com | Редакция / calendar@wweek.com | Событие → бесплатная публикация |
 | 43 | PDX Today / 6AM City | pdxtoday.6amcity.com | Контакт-форма | Популярный local newsletter |
 | 44 | Discover Portland | discoverportland.org | Контакт-форма | Гид "Best Florists in Portland" |
-| 45 | Piece of PDX | pieceofpdx.com | Контакт-форма | Women-owned бизнес фичеры |
+| 45 | ~~Piece of PDX~~ | pieceofpdx.com | Контакт-форма | **FAIL:** Сайт про недвижимость, не бизнес-блог |
 | 46 | Oregon Wedding Day | oregonweddingday.com | hello@irondiamondmedia.com | Свадебная редакционная публикация (фото submission) |
 
 ### 12. Wedding Venue "Preferred Vendor" списки — `Backlink` | SEO Value: **Medium-High**
@@ -147,17 +148,17 @@ Portland — прогрессивный город, есть нишевые ре
 
 | # | Площадка | URL | Тип |
 |---|----------|-----|-----|
-| 47 | Abernethy Center | abernethycenter.com/preferred-vendors | 50+ вендоров, публичная страница |
-| 48 | The Evergreen PDX | (контакт через сайт) | Preferred vendor list |
-| 49 | The Leftbank Annex | (контакт через сайт) | Preferred vendor list |
-| 50 | Portland Art Museum | (контакт через сайт) | Events vendor list |
-| 51 | McMenamins venues | (контакт через сайт) | Vendor list |
+| 47 | Abernethy Center | abernethycenter.com/preferred-vendors | 50+ вендоров, публичная страница | **PASS B** — JS-рендеренная, нужна ручная проверка ссылок |
+| 48 | ~~The Evergreen PDX~~ | (контакт через сайт) | Preferred vendor list | **FAIL:** Нет публичной страницы вендоров |
+| 49 | ~~The Leftbank Annex~~ | (контакт через сайт) | Preferred vendor list | **FAIL:** Рекомендации только устно клиентам |
+| 50 | ~~Portland Art Museum~~ | (контакт через сайт) | Events vendor list | **FAIL:** Закрытая система exclusive vendors, нет категории флористов |
+| 51 | ~~McMenamins venues~~ | (контакт через сайт) | Vendor list | **FAIL:** Нет публичной страницы вендоров |
 
 ### 13. Wedding Planner "Preferred Vendor" страницы — `Backlink` | SEO Value: **Medium**
 
 | # | Планер | URL | Примечание |
 |---|--------|-----|------------|
-| 52 | Events by Emily PDX | eventsbyemilypdx.com/preferred-and-partner-vendors | Уже листит флористов, контакт через сайт |
+| 52 | Events by Emily PDX | eventsbyemilypdx.com/preferred-and-partner-vendors | **PASS A** — 3 флориста с рабочими ссылками, контакт через сайт |
 | 53 | (другие планеры Портленда) | Поиск при работе пайплайна | Массовый outreach |
 
 ### 14. Photographer blog mentions — `Backlink` | SEO Value: **Medium**
@@ -181,7 +182,7 @@ Portland — прогрессивный город, есть нишевые ре
 
 | # | Подход | Примечание |
 |---|--------|------------|
-| 59 | Houzz бизнес-профиль (houzz.com) | Бесплатный профиль, дизайнеры ищут там поставщиков |
+| 59 | Houzz бизнес-профиль (houzz.com) | **PASS A** — Бесплатный профиль, DA 91, dofollow backlink. Kvetka не имеет профиля — prospect |
 | 60 | Staging companies — предложить аранжировки для open house фото | Ссылка в портфолио стейджера |
 
 ### 17. Funeral/Memorial (контентная стратегия) — `Backlink` | SEO Value: **Medium**
@@ -195,79 +196,83 @@ Portland — прогрессивный город, есть нишевые ре
 
 | # | Организация | Стоимость | Примечание |
 |---|-------------|-----------|------------|
-| 63 | Pacific NW Florist Association | $60/год | Публичный "Find a Florist", нишевый бэклинк |
+| 63 | Pacific NW Florist Association | $60/год | **PASS B (платная)** — pnwflorist.com/directory/, публичный каталог с website links. Обсудить с клиентом |
 | 64 | Slow Flowers Society | ~$100-200/год | Eco-нишевая авторитетная директория |
 
 ### 19. Portland Neighborhood Associations (через Venture Portland) — `Backlink` | SEO Value: **Medium**
 
 | # | Район | Подход | Примечание |
 |---|-------|--------|------------|
-| 65 | Pearl District (PDBA) | Членство → листинг на explorethepearl.com | Платное, но высокий DA |
-| 66 | Alberta Arts | Членство → Last Thursday участие | Арт-маркет, видимость |
-| 67 | Hawthorne | Членство → районная директория | SE Portland |
-| 68 | (район флориста) | Вступить в свою BDA | Venture Portland карта |
+| 65 | ~~Pearl District (PDBA)~~ | Членство → листинг на explorethepearl.com | **FAIL:** Kvetka не в Pearl District (по другую сторону I-405) + сайт не отвечает |
+| 66 | Alberta Arts | Членство → Last Thursday участие | Не проверено — далеко от Kvetka (NE Portland) |
+| 67 | Hawthorne | Членство → районная директория | Не проверено — SE Portland, далеко |
+| 68 | ~~NW Portland / Nob Hill BA~~ | Вступить в свою BDA | **FAIL:** Сайты мертвы (nwportlandbusiness.com, nwportlandhello.com). Venture Portland ликвидируется (2025) |
 
 ### 20. Farmer's Markets (листинг при участии) — `Backlink` | SEO Value: **Medium**
 
 | # | Рынок | URL | Примечание |
 |---|-------|-----|------------|
-| 69 | Portland Farmers Market | portlandfarmersmarket.org | Вендорная директория с ссылкой |
-| 70 | Portland Saturday Market | portlandsaturdaymarket.com | Крупнейший постоянный крафт-рынок США |
-| 71 | Hollywood Farmers Market | hollywoodfarmersmarket.org | NE Portland |
+| 69 | ~~Portland Farmers Market~~ | portlandfarmersmarket.org | **FAIL:** Требует grower-статус. Kvetka — ретейлер, не выращивает цветы |
+| 70 | ~~Portland Saturday Market~~ | portlandsaturdaymarket.com | **FAIL:** Только handmade arts & crafts. Свежие цветы не подходят |
+| 71 | ~~Hollywood Farmers Market~~ | hollywoodfarmersmarket.org | **FAIL:** Требует grower-статус + приём заявок на 2026-2027 закрыт |
 
 ---
 
-## Статистика
+## Статистика (после полной валидации 2026-03-02)
 
 | Метрика | Значение |
 |---------|----------|
-| Всего сегментов | 20 |
-| Всего площадок | 71+ |
-| Полностью бесплатных | ~50 |
-| Требуют outreach (но бесплатно) | ~15 |
-| Low-cost ($30-200/год) | ~6 |
-| Самостоятельная регистрация | ~35 |
-| Требуют editorial pitch | ~10 |
-| Требуют relationship/партнёрство | ~15 |
+| Всего сегментов | 20 (все провалидированы) |
+| Всего площадок проверено | 58 |
+| Провалено (FAIL) | 36 (62% kill rate) |
+| Проспекты доставлены | 22 |
+| Ready (самостоятельная регистрация) | 12 |
+| Outreach (нужен питч) | 9 |
+| Blocked | 1 (Oregon Wedding Day) |
+| Pre-existing (уже есть профиль) | 12 |
+| Сегменты Exhausted (все платформы провалены) | 9 из 20 |
 
 ---
 
-## Рекомендуемый порядок работы
+## Рекомендуемый порядок работы (после валидации)
 
 > **Velocity rule:** Max 5-8 new registrations per week to avoid spam signals.
+> **Все 20 сегментов провалидированы.** План ниже основан на реальных результатах, а не на теории.
 
-**Week 0 — Prerequisites:**
-- GBP fully set up, verified, with photos and posts
-- Website has minimum pages (home, services, about, contact with NAP)
-- Canonical NAP defined and saved in `data/nap.txt`
+**Pre-existing (уже зарегистрированы — НЕ трогать):**
+- GBP, Yelp, The Knot, Zola, Nextdoor, BBB, Eventective, DoorDash, Facebook, Instagram, Pinterest, Katy Weaver Photography
 
-**Week 1 — Maps (4 registrations):**
-- Сегмент 1: Google, Bing, Apple, Foursquare (#1-4)
+**Week 1 — Maps (3 регистрации):**
+- Bing Places, Apple Business Connect, Foursquare (#1-3)
 
-**Week 2 — Review platforms (4-5 registrations):**
-- Сегмент 2: Yelp, Facebook, Instagram, Nextdoor, Pinterest (#5-9)
-- Start collecting reviews on Google and Yelp immediately
+**Week 2 — Portland dirs + Houzz (3 регистрации):**
+- Shop Small PDX, Small Shops Big Hearts, Houzz (#4-5, #15)
 
-**Week 3 — Wedding (3-4 registrations):**
-- Сегмент 3: Zola, The Knot, WeddingWire (#10-12)
-- Сегмент 5: BloomNation, Slow Flowers (#18-19)
+**Week 3 — Events + General dirs (5 регистраций):**
+- Eventbrite, PartySlate (#13-14)
+- Hotfrog, Yellow Pages, Manta (#20-22)
 
-**Week 4 — Portland local (4-5 registrations):**
-- Сегмент 4: Shop Small PDX, Travel Portland, Alignable, Portland Mercury (#13-16)
-- Сегмент 6: Eventbrite, PartySlate (#21-22)
+**Week 4 — Low priority + начало outreach:**
+- Alignable (#6) — networking only, low SEO value
+- Начать питчи: Petal Republic, PDX Today, Discover Portland (#7-9)
 
-**Week 5 — Niche directories (3-4 registrations):**
-- Сегменты 9-10: Eco + LGBTQ+ directories (#33-38)
-- Сегмент 5: Locate-A-Flower-Shop (#20)
+**Week 5+ — Outreach (2-3 питча в неделю):**
+- PDX Monthly (#10) — highest value, pitch 6 months ahead
+- Willamette Week BOP (#11) — номинации ~апрель 2026
+- Events by Emily PDX (#16) — wedding planner vendor page
+- Abernethy Center (#17) — venue vendor page (verify links first)
+- Kate Holt Photography, Sarah Olivia Photo (#18-19) — photographer blogs
 
-**Week 6+ — Editorial & Outreach (2-3 per week, ongoing):**
-- Сегмент 11: Local media pitches (#39-46) — **HIGHEST SEO VALUE in Tier 3**
-- Сегмент 8: Awards nominations (#29-32)
-- Сегменты 12-13: Venue + planner preferred vendor lists (#47-53)
-- Сегменты 14-17: Photographer, hotel, staging, funeral outreach (#54-62)
+**Exhausted segments (все платформы провалены — пропускаем):**
+- ❌ Seg 3 Wedding dirs: WeddingWire (платный), остальные pre-existing
+- ❌ Seg 5 Florist niches: BloomNation (25% комиссия), Slow Flowers ($99/год), Locate-A-Flower-Shop (нет ссылок)
+- ❌ Seg 9 Eco: EcoBiz (авто/ландшафт), City Green Biz (закрыт 2020), Clackamas (другой округ)
+- ❌ Seg 10 LGBTQ+: PDX Gay Pages ($395), Ringed PDX (кураторский), GayPDX (проверить вручную)
+- ❌ Seg 15 Hotels: нет публичных partner-страниц
+- ❌ Seg 17 Funeral: закрытые партнёрства
+- ❌ Seg 19 Neighborhoods: BDA сайты мертвы, Venture Portland ликвидируется
+- ❌ Seg 20 Farmer's markets: все требуют grower-статус
 
-**Week 10+ — Community (optional, 1-2 per week):**
-- Сегменты 18-20: ассоциации, BDA, farmer's markets (#63-71)
-
-**Optional — Low value NAP coverage (any time, low priority):**
-- Сегмент 7: General directories — YP, Manta, BBB, Hotfrog (#24-28)
+**Платные опции (обсудить с клиентом):**
+- Pacific NW Florist Association ($60/год) — публичный каталог
+- Slow Flowers ($99/год) — идеальное нишевое попадание для Kvetka

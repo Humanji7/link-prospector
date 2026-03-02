@@ -2,7 +2,9 @@
 
 **Date:** 2026-03-02
 **Segment:** 4 — Portland-specific directories
-**Found:** 8 | **Failed Gate 1:** 3 | **Delivered:** 5
+**Found:** 8 | **Failed Gate 1:** 3 | **Delivered:** 5 → **3 after re-validation**
+
+> Re-validation 2026-03-02: Portland Mercury removed (EverOut platform — restaurants/bars/events only, no florist category, Gate 1 fail). Travel Portland removed (free Insider tier has no public listing or backlink, Gate 3 fail). Alignable downgraded to Networking/Low.
 
 ---
 
@@ -85,66 +87,28 @@
 
 **NAP:** Canonical from data/nap.txt
 **Anchor:** Descriptive ("Portland European-style florist")
+**Note (re-validation):** SEO type changed to Networking, SEO Value downgraded to Low. Links likely nofollow. Real value = B2B networking, not backlinks.
 
 ---
 
-## 4. Portland Mercury — Submit Listing
+## ~~4. Portland Mercury — Submit Listing~~ REMOVED
 
-- **URL:** https://www.portlandmercury.com
-- **Register:** https://post.portlandmercury.com/submit-listing
-- **Type:** Local Media Directory
-- **SEO:** Backlink | Value: High
-- **Cost:** Free
-- **Category:** Business/Shopping
-- **Reviews:** No
-- **Grade:** B | **Status:** Ready (needs manual check — JS form)
-
-**What you get:**
-- Listing on Portland Mercury (major local alt-weekly)
-- High domain authority backlink
-
-**How to list:**
-1. Go to post.portlandmercury.com/submit-listing
-2. Select business/shop listing type
-3. Fill business details, submit
-4. NOTE: JS-rendered form — try different browser if issues
-
-**NAP:** Canonical from data/nap.txt
-**Anchor:** URL ("kvetkaflower.com")
+**Removed after re-validation.** The submit-listing URL (post.portlandmercury.com/submit-listing) redirects to a login page. The underlying platform is EverOut — a directory for restaurants, bars, events, movies, and entertainment. Categories: Restaurants, Bars & Clubs, Services, Cannabis, Grocery. No florist/flower category exists. **Gate 1 fail: no relevant category.**
 
 ---
 
-## 5. Travel Portland — Insider Partnership
+## ~~5. Travel Portland — Insider Partnership~~ REMOVED
 
-- **URL:** https://www.travelportland.com
-- **Register:** https://www.travelportland.com/about-us/partnership/
-- **Type:** Tourism Partnership Program
-- **SEO:** Backlink | Value: Medium
-- **Cost:** Free (Insider tier)
-- **Category:** Retail / Shopping
-- **Reviews:** No
-- **Grade:** B | **Status:** Ready (position as tourist retail)
-
-**What you get:**
-- Free Locl.io Premium for GBP optimization
-- Monthly newsletters, networking events
-- 25% discount on visitor center brochures
-
-**How to list:**
-1. Go to travelportland.com/about-us/partnership/
-2. Fill partnership form, select Insider (free)
-3. Wait for team follow-up
-4. Position as: retail/gifts for tourists + workshop experiences
-
-**NAP:** Canonical from data/nap.txt
-**Anchor:** Generic ("visit our flower shop")
+**Removed after re-validation.** Free Insider tier provides: Locl.io GBP tool, newsletters, networking, brochure discounts. **No public-facing directory listing or backlink on travelportland.com.** The B2B partner directory is internal (Investor tier only, $300/yr) and not publicly visible. **Gate 3 fail: no backlink, no public listing.**
 
 ---
 
-## Skipped
+## Skipped / Removed
 
 | Platform | Reason |
 |----------|--------|
 | Portland Buy Local | Portland MAINE, not Oregon |
 | The City Direct | 403 error — couldn't verify registration |
 | portlandonline.us | Timeout — couldn't verify |
+| Portland Mercury | EverOut platform — restaurants/bars/events only, no florist category (re-validation) |
+| Travel Portland (Insider) | Free tier has no public listing or backlink (re-validation) |

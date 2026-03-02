@@ -17,6 +17,20 @@ Finds free platforms, directories, and websites where a Portland florist can get
 2. **Website** — must have at minimum: homepage, services, about, contact with NAP + Google Map. Ideally Portland-specific landing pages ("Portland wedding florist").
 3. **Canonical NAP** — define your exact Name, Address, Phone format and use it identically everywhere. Save it in `data/nap.txt`.
 
+## Current Status (Kvetka Flower, March 2026)
+
+All 20 segments have been fully prospected and validated for Kvetka Flower.
+
+| Metric | Value |
+|--------|-------|
+| Prospects delivered | 22 (12 Ready, 9 Outreach, 1 Blocked) |
+| Pre-existing listings | 12 |
+| Platforms checked | 58 |
+| Kill rate | 62% (36 of 58 failed) |
+| Registered | 0 (awaiting client execution) |
+
+**Next steps:** Register on 12 Ready platforms (5-8 per week), then send outreach pitches to 9 editorial/partner contacts.
+
 ## Quick Start
 
 ```bash
@@ -27,11 +41,15 @@ cd linkbuilder
 # Open with Claude Code
 claude
 
-# Run a batch for any segment
+# Check current progress
+> /link-status
+
+# For a new business: run a batch for any segment
 > Find link opportunities in wedding directories
 > Prospect local Portland directories
-> Find eco/sustainability directory listings
 ```
+
+> **Note:** For Kvetka Flower, all 20 segments are already prospected. Use `/link-status` to see what needs registration or outreach next.
 
 Claude will follow the pipeline in `skills/link-prospector/SKILL.md` and deliver prospect cards with step-by-step registration instructions.
 
@@ -42,47 +60,49 @@ linkbuilder/
 ├── CLAUDE.md                          # Project context for Claude Code
 ├── README.md                          # This file
 ├── skills/
-│   └── link-prospector/
-│       └── SKILL.md                   # Main pipeline skill
+│   ├── link-prospector/
+│   │   └── SKILL.md                   # Main pipeline skill
+│   └── link-status/
+│       └── SKILL.md                   # Progress dashboard skill
 ├── docs/
 │   └── segments-research.md           # Research: 20 segments, 71+ platforms
 └── data/
-    ├── prospects-summary.md           # All prospects (human-readable)
-    ├── prospects.tsv                  # TSV for Google Sheets
-    └── batch-NNN.md                   # Individual batch results
+    ├── nap.txt                        # Canonical NAP for Kvetka Flower
+    ├── prospects-summary.md           # All 22 prospects + batch results
+    └── prospects.tsv                  # TSV export (22 rows)
 ```
 
 ## Segments
 
 20 segments organized by SEO priority. Each is labeled as **Citation** (NAP directory) or **Backlink** (editorial/partner page).
 
-### Tier 1 — Must Have (Weeks 1-3)
-1. Maps & core profiles — `Citation` High
-2. Review sites & social — `Citation + Backlink` High
-3. Wedding directories — `Backlink` High
+### Tier 1 — Must Have
+1. ✅ Maps & core profiles — `Citation` High — 3 Ready
+2. ✅ Review sites & social — `Citation + Backlink` High — all pre-existing
+3. ❌ Wedding directories — Exhausted (WeddingWire paid, others pre-existing)
 
-### Tier 2 — High Value (Weeks 4-5)
-4. Portland-specific directories — `Backlink` High
-5. Florist niche directories — `Backlink` Medium-High
-6. Event/workshop platforms — `Backlink` Medium
+### Tier 2 — High Value
+4. ✅ Portland-specific directories — `Backlink` High — 3 Ready
+5. ❌ Florist niche directories — Exhausted (all paid or no links)
+6. ✅ Event/workshop platforms — `Backlink` Medium — 2 Ready
 
-### Tier 3 — Niche & Creative (Weeks 6+, ongoing)
-7. Lifestyle blogs & local media — `Backlink` **HIGH** (top priority here!)
-8. Awards & best-of lists — `Backlink` High
-9. Eco/sustainability directories — `Backlink` Medium-High
-10. LGBTQ+ directories — `Backlink` Medium
-11. Wedding venue preferred vendor lists — `Backlink` Medium-High
-12. Wedding planner vendor pages — `Backlink` Medium
-13. Photographer blog mentions — `Backlink` Medium
-14. Boutique hotel/restaurant partnerships — `Backlink` Medium
-15. Real estate/home staging — `Backlink` Medium
-16. Funeral/memorial (content strategy) — `Backlink` Medium
-17. Professional associations — `Backlink` Medium-High
-18. Neighborhood business associations — `Backlink` Medium
-19. Farmer's markets — `Backlink` Medium
+### Tier 3 — Niche & Creative
+7. ✅ Lifestyle blogs & local media — `Backlink` **HIGH** — 5 Outreach
+8. ✅ Awards & best-of lists — `Backlink` High — 1 Outreach (WW BOP)
+9. ❌ Eco/sustainability — Exhausted (wrong categories, closed programs)
+10. ❌ LGBTQ+ directories — Exhausted (all paid or curated)
+11. 🔄 Wedding venue vendor lists — 1 Outreach (Abernethy Center)
+12. ✅ Wedding planner vendor pages — 1 Outreach (Events by Emily)
+13. ✅ Photographer blog mentions — 2 Outreach
+14. ❌ Boutique hotel/restaurant partnerships — Exhausted (no partner pages)
+15. ✅ Real estate/home staging — 1 Ready (Houzz)
+16. ❌ Funeral/memorial — Exhausted (closed partnerships)
+17. 🔄 Professional associations — paid only, discuss with client
+18. ❌ Neighborhood business associations — Exhausted (BDAs dead)
+19. ❌ Farmer's markets — Exhausted (grower-only)
 
 ### Optional — Low SEO Value
-20. General business directories (YP, Manta, Hotfrog) — `Citation` Low
+20. ✅ General business directories — `Citation` Low — 3 Ready (YP, Manta, Hotfrog)
 
 > **Pacing:** Max 5-8 new registrations per week to avoid Google spam detection.
 

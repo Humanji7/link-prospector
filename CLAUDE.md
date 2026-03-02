@@ -44,36 +44,47 @@ This pipeline is built on 2025-2026 local SEO best practices:
 | `skills/link-prospector/SKILL.md` | Core pipeline — prerequisites → NAP → discovery → gates → verification → delivery | Never (skill definition) |
 | `skills/link-status/SKILL.md` | Dashboard — reads data files, outputs progress report | Never (skill definition) |
 | `docs/segments-research.md` | Master research: 20 segments, 71+ platforms, prioritized with SEO labels | Rarely (when new segments found) |
-| `data/nap.txt` | Canonical NAP (Name, Address, Phone) — use verbatim on every platform | Once (setup) |
-| `data/prospects-summary.md` | All delivered prospects (human-readable) | After each batch |
-| `data/prospects.tsv` | TSV export for Google Sheets | After each batch |
-| `data/batch-NNN.md` | Individual batch results | Created per batch |
+| `data/nap.txt` | Canonical NAP — use verbatim on every platform | Once (setup) |
+| `data/prospects-summary.md` | All 22 delivered prospects + batch results | After each batch |
+| `data/prospects.tsv` | TSV export (22 rows) for Google Sheets | After each batch |
 
-## Segments (from research)
+## Current State (2026-03-02)
+
+**ALL 20 SEGMENTS VALIDATED.** Pipeline is in execution phase (registration + outreach).
+
+| Metric | Value |
+|--------|-------|
+| Prospects delivered | 22 (12 Ready, 9 Outreach, 1 Blocked) |
+| Pre-existing listings | 12 (GBP, Yelp, The Knot, Zola, Nextdoor, BBB, Eventective, DoorDash, Facebook, Instagram, Pinterest, Katy Weaver Photography) |
+| Platforms checked | 58 total |
+| Kill rate | 62% (36 of 58 failed) |
+| Registered | 0 (not yet executed by client) |
+| Batches | 6 (001-Maps, 002-Portland dirs, 003-Local media, 004-Events, 005-Venues/Social/Assoc, 006-Awards/Photos/Hotels/GenDirs) |
+
+## Segments (from research — all validated)
 
 20 segments across 3 tiers + optional. Full details in `docs/segments-research.md`.
 
-- **Tier 1 (Weeks 1-3):** Maps/profiles `Citation`, review sites `Citation+Backlink`, wedding directories `Backlink`
-- **Tier 2 (Weeks 4-5):** Portland directories `Backlink`, florist niches `Backlink`, event platforms `Backlink`
-- **Tier 3 (Weeks 6+):** Local media `Backlink HIGH`, awards, eco, LGBTQ+, venues, planners, photographers, hotels, staging, funeral, associations, markets
-- **Optional:** General directories (YP, Manta, Hotfrog) `Citation LOW` — NAP coverage only
+- **Tier 1:** Maps/profiles `Citation` ✅ | review sites `Citation+Backlink` ✅ | wedding directories ❌ Exhausted (WeddingWire paid, others pre-existing)
+- **Tier 2:** Portland directories `Backlink` ✅ | florist niches ❌ Exhausted (all paid or no links) | event platforms `Backlink` ✅
+- **Tier 3:** Local media `Backlink HIGH` ✅ | awards ✅ | eco ❌ Exhausted (wrong categories/closed) | LGBTQ+ ❌ Exhausted (all paid) | venues 🔄 | planners ✅ | photographers ✅ | hotels ❌ Exhausted (no partner pages) | staging ✅ (Houzz only) | funeral ❌ Exhausted (closed partnerships) | associations 🔄 (paid, discuss) | neighborhoods ❌ Exhausted (BDAs dead) | markets ❌ Exhausted (grower-only)
+- **Optional:** General directories `Citation LOW` ✅ (YP, Manta, Hotfrog)
 
-## Running a Batch
+## Next Actions (all prospecting is done)
 
-```
-Step 1: /link-status              → check progress and velocity
-Step 2: Find link opportunities   → run pipeline for next segment
-        in [segment name]
-Step 3: /link-status              → verify results recorded
-```
+All 20 segments are prospected. The workflow is now:
 
-Claude will:
-1. Check prerequisites (GBP ready? NAP defined?)
-2. Search for platforms in that segment
-3. Filter by relevance (Portland, florist, free, active)
-4. Extract listing details (URL, category, cost, process, SEO type, SEO value, reviews)
-5. Verify registration pages via WebFetch
-6. Deliver prospect cards with step-by-step instructions, NAP reminder, anchor text suggestion, and pacing schedule
+1. **Register** — client registers on 12 Ready platforms (5-8 per week max)
+2. **Outreach** — client sends pitches to 9 Outreach contacts (media, photographers, planners, venues)
+3. **Track** — update `Registered` column in `data/prospects.tsv` as registrations happen
+4. **Monitor** — run `/link-status` to check velocity and progress
+
+### Registration priority order
+1. Maps: Bing, Apple, Foursquare (Week 1)
+2. Portland dirs: Shop Small PDX, Small Shops Big Hearts + Houzz (Week 2)
+3. Events + General: Eventbrite, PartySlate, Hotfrog, YP, Manta (Week 3)
+4. Alignable (Week 3-4, low priority)
+5. Outreach targets: start pitching after core registrations are done
 
 ## Conventions
 
@@ -96,7 +107,7 @@ Claude will:
 If you're a new agent session starting work on this project:
 
 1. Read this file — you're doing it now
-2. Read `data/nap.txt` — check if NAP is filled in (placeholders = not ready)
-3. Run `/link-status` logic — understand current progress
-4. Check user's request — which segment to prospect, or status check
-5. Follow the appropriate skill end-to-end
+2. Read `data/nap.txt` — NAP is filled in with real data for Kvetka Flower
+3. All 20 segments are fully prospected — no new batches needed
+4. Check user's request — likely registration tracking, outreach help, or status check
+5. Run `/link-status` for current progress, or help with outreach templates

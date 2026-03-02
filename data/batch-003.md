@@ -2,7 +2,7 @@
 
 **Date:** 2026-03-02
 **Segment:** 11 — Lifestyle blogs & local media
-**Found:** 8 | **Delivered:** 6 | **Skipped:** 2
+**Found:** 8 | **Delivered:** 5 | **Blocked:** 1 | **Skipped:** 2
 
 ---
 
@@ -83,18 +83,18 @@
 
 ---
 
-## 6. Oregon Wedding Day — Wedding Editorial
+## 6. Oregon Wedding Day — Wedding Editorial — BLOCKED
 
 - **URL:** https://oregonweddingday.com
 - **Submit:** oregonweddingday.com/submit-your-wedding
 - **Type:** Editorial Feature
 - **SEO:** Backlink | Value: Medium-High
 - **Cost:** Free (editorial)
-- **Grade:** B | **Status:** Outreach (needs wedding photos)
+- **Grade:** B | **Status:** Blocked (needs wedding portfolio)
 
 **Contact:** hello@irondiamondmedia.com
 
-**Requirements:** Min 30 wedding photos, vendor credit list, Oregon weddings only. Coordinate with photographer.
+**Requirements (re-validated):** 40-60 curated wedding photos (couple, party, décor, food, invitations, venue, candids) + complete vendor list + Dropbox share link. Oregon weddings only. Deadline: September 15, 2026 (for weddings Feb-Sep 2026). Response in 4-6 weeks after deadline. **Blocked until client confirms professional wedding portfolio exists.**
 
 ---
 
