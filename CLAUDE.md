@@ -4,6 +4,27 @@
 
 Automated pipeline for finding FREE link-building opportunities for a local florist in Portland, Oregon. Uses Claude Code as the execution engine — the user runs skills to discover, verify, and track directory listings, vendor pages, editorial mentions, and other backlink sources.
 
+## Skills (agent entry points)
+
+Two skills. Each is a self-contained pipeline the agent follows end-to-end.
+
+| Skill | File | Purpose | Trigger |
+|-------|------|---------|---------|
+| `/link-prospector` | `skills/link-prospector/SKILL.md` | **Core pipeline.** Discovers, verifies, and delivers free link-building prospects for a given segment. Writes results to `data/`. | "Find link opportunities in [segment]" or `/link-prospector` |
+| `/link-status` | `skills/link-status/SKILL.md` | **Dashboard.** Read-only progress report — overall stats, segment completion, velocity check, next step. No web searches, just file reads. | "Show status" or `/link-status` |
+
+### How they work together
+
+```
+/link-status → see what's done, what's next
+    ↓
+/link-prospector → run a batch for the next segment
+    ↓
+/link-status → verify batch was recorded, plan next week
+```
+
+**Rule:** Always run `/link-status` before starting a new batch to check velocity and avoid duplicate work.
+
 ## SEO Framework
 
 This pipeline is built on 2025-2026 local SEO best practices:
@@ -16,26 +37,21 @@ This pipeline is built on 2025-2026 local SEO best practices:
 - **Review generation** — empty profiles hurt; platforms with reviews need 3-5 genuine reviews after registration
 - **SEO Value assessment** — based on real traffic + editorial control + thematic relevance (not just DA)
 
-## How It Works
-
-1. User runs `/link-prospector` skill (or describes what they need)
-2. Claude follows the pipeline in `skills/link-prospector/SKILL.md`
-3. Results are delivered as prospect cards and saved to `data/`
-
 ## Key Files
 
-| File | Purpose |
-|------|---------|
-| `skills/link-prospector/SKILL.md` | Main pipeline skill — prerequisites → NAP → discovery → gates → verification → delivery |
-| `docs/segments-research.md` | Master research: 20 segments, 71+ platforms, prioritized with SEO labels |
-| `data/nap.txt` | Canonical NAP (Name, Address, Phone) — use verbatim on every platform |
-| `data/prospects-summary.md` | All delivered prospects (human-readable) |
-| `data/prospects.tsv` | TSV export for Google Sheets |
-| `data/batch-NNN.md` | Individual batch results |
+| File | Purpose | Modified by |
+|------|---------|-------------|
+| `skills/link-prospector/SKILL.md` | Core pipeline — prerequisites → NAP → discovery → gates → verification → delivery | Never (skill definition) |
+| `skills/link-status/SKILL.md` | Dashboard — reads data files, outputs progress report | Never (skill definition) |
+| `docs/segments-research.md` | Master research: 20 segments, 71+ platforms, prioritized with SEO labels | Rarely (when new segments found) |
+| `data/nap.txt` | Canonical NAP (Name, Address, Phone) — use verbatim on every platform | Once (setup) |
+| `data/prospects-summary.md` | All delivered prospects (human-readable) | After each batch |
+| `data/prospects.tsv` | TSV export for Google Sheets | After each batch |
+| `data/batch-NNN.md` | Individual batch results | Created per batch |
 
 ## Segments (from research)
 
-20 segments across 3 tiers + optional:
+20 segments across 3 tiers + optional. Full details in `docs/segments-research.md`.
 
 - **Tier 1 (Weeks 1-3):** Maps/profiles `Citation`, review sites `Citation+Backlink`, wedding directories `Backlink`
 - **Tier 2 (Weeks 4-5):** Portland directories `Backlink`, florist niches `Backlink`, event platforms `Backlink`
@@ -45,7 +61,10 @@ This pipeline is built on 2025-2026 local SEO best practices:
 ## Running a Batch
 
 ```
-User: Find link opportunities in [segment name]
+Step 1: /link-status              → check progress and velocity
+Step 2: Find link opportunities   → run pipeline for next segment
+        in [segment name]
+Step 3: /link-status              → verify results recorded
 ```
 
 Claude will:
@@ -71,3 +90,13 @@ Claude will:
 - **Location:** Portland, Oregon
 - **Services:** Wedding florals, events, sympathy, daily bouquets, workshops
 - **Goal:** Maximum free backlinks and directory presence
+
+## Agent Quick Start
+
+If you're a new agent session starting work on this project:
+
+1. Read this file — you're doing it now
+2. Read `data/nap.txt` — check if NAP is filled in (placeholders = not ready)
+3. Run `/link-status` logic — understand current progress
+4. Check user's request — which segment to prospect, or status check
+5. Follow the appropriate skill end-to-end

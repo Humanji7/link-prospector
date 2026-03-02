@@ -1,17 +1,26 @@
 CANONICAL NAP — Use EXACTLY this on every platform
 ━━━━━━━━━━━━━━━━━━━━━━
-Business Name: [Your Business Name — exactly as in Google Business Profile]
-Address:       [123 Main Street, Suite 100]
+Business Name: Kvetka Flower
+Address:       110 NW King Ave
 City/State:    Portland, OR
-ZIP:           [97201]
-Phone:         [(503) 555-1234]
-Website:       [https://www.yourdomain.com]
-Email:         [hello@yourdomain.com]
+ZIP:           97210
+Phone:         (503) 200-8561
+
+Website:       https://kvetkaflower.com
+Email:         info@kvetkaflower.com
 ━━━━━━━━━━━━━━━━━━━━━━
+
+SOCIAL:
+- Instagram: https://instagram.com/kvetka_flower/
+- Facebook:  https://facebook.com/profile.php?id=61568627664955
+- TikTok:    https://tiktok.com/@marykavaliova
+- Pinterest: https://pinterest.com/kvetka_flower/
+
+HOURS: Open Daily 10 AM - 10 PM
 
 RULES:
 - Copy-paste these values into every registration form
-- Never abbreviate (Street ≠ St., Suite ≠ Ste.)
-- Never change phone format ((503) 555-1234 everywhere)
-- Never switch between www and non-www
+- Never abbreviate (Ave ≠ Avenue — always use "Ave")
+- Never change phone format ((503) 200-8561 everywhere)
+- Always use https://kvetkaflower.com (no www)
 - If a platform auto-formats differently, override manually if possible
