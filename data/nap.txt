@@ -1,0 +1,17 @@
+CANONICAL NAP — Use EXACTLY this on every platform
+━━━━━━━━━━━━━━━━━━━━━━
+Business Name: [Your Business Name — exactly as in Google Business Profile]
+Address:       [123 Main Street, Suite 100]
+City/State:    Portland, OR
+ZIP:           [97201]
+Phone:         [(503) 555-1234]
+Website:       [https://www.yourdomain.com]
+Email:         [hello@yourdomain.com]
+━━━━━━━━━━━━━━━━━━━━━━
+
+RULES:
+- Copy-paste these values into every registration form
+- Never abbreviate (Street ≠ St., Suite ≠ Ste.)
+- Never change phone format ((503) 555-1234 everywhere)
+- Never switch between www and non-www
+- If a platform auto-formats differently, override manually if possible
